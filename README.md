@@ -10,4 +10,4 @@
 
 Хаффман + RLE в одной картинке.
 
-[Huffman image generator on Babylon.js (Version 2 - Huffman + RLE One image) | Babylon.js Playground](https://playground.babylonjs.com/#9ZOZD1)
+[Huffman image generator on Babylon.js (Version 2 - Huffman + RLE One image) | Babylon.js Playground](https://playground.babylonjs.com/#9ZOZD1#1)
