@@ -11,3 +11,7 @@
 Хаффман + RLE в одной картинке.
 
 [Huffman image generator on Babylon.js (Version 2 - Huffman + RLE One image) | Babylon.js Playground](https://playground.babylonjs.com/#9ZOZD1#1)
+
+АХАХАХ у меня получилось! Это слёзы радости 🥲🥰 я прошёл ад.
+
+[Huffman image generator on Babylon.js (Version 3 - RELIC One image) | Babylon.js Playground](https://playground.babylonjs.com/#372B1V)
