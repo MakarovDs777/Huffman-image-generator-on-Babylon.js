@@ -20,4 +20,4 @@
 
 [Huffman image generator on Babylon.js (Version 4 - RELIC More image) | Babylon.js Playground](https://playground.babylonjs.com/#5YA0UT)
 
-Получилась только зелёная дебильная полоска в итоге!
+Получилась только зелёная дебильная полоска в итоге! Хотя писалось что меньше мегабайт места занимает!
