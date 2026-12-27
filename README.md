@@ -18,6 +18,6 @@
 
 Да ну дебильное говно какое-то что-бы просто ужать сранный фантик от конфетки пришлось резать его на 32 части, и ещё с тормозами.
 
-[Huffman image generator on Babylon.js (Version 4 - RELIC More images) | Babylon.js Playground](https://playground.babylonjs.com/#5YA0UT)
+[Huffman image generator on Babylon.js (Version 4 - RELIC More images) | Babylon.js Playground](https://playground.babylonjs.com/#5YA0UT#2)
 
 Получилась только зелёная дебильная полоска в итоге! Хотя писалось что меньше мегабайт места занимает!
