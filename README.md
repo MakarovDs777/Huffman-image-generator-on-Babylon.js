@@ -22,4 +22,4 @@
 
 Получилась только зелёная дебильная полоска в итоге! Хотя писалось что меньше мегабайт места чем 2.6 МБ занимает даже после стирания площадка бабилона не сохраняет!
 
-[Huffman image generator on Babylon.js (Version 5 - RELIC One image:Replacing Unicode patterns with sequences of Unicode) | Babylon.js Playground](https://playground.babylonjs.com/#YTQY7E#1)
+[Huffman image generator on Babylon.js (Version 5 - RELIC One image:Replacing Unicode patterns with sequences of Unicode) | Babylon.js Playground](https://playground.babylonjs.com/#YTQY7E#3)
