@@ -14,7 +14,7 @@
 
 АХАХАХ у меня получилось! Это слёзы радости 🥲🥰 я прошёл ад.
 
-[Huffman image generator on Babylon.js (Version 3 - RELIC One image) | Babylon.js Playground](https://playground.babylonjs.com/#372B1V#1)
+[Huffman image generator on Babylon.js (Version 3 - RELIC One image) | Babylon.js Playground](https://playground.babylonjs.com/#372B1V#2)
 
 Да ну дебильное говно какое-то что-бы просто ужать сранный фантик от конфетки пришлось резать его на 32 части, и ещё с тормозами.
 
